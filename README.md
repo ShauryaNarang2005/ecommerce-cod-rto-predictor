@@ -63,7 +63,19 @@ RTO-Predictor-Pro/
 ├── app.py                        # Streamlit Frontend Dashboard
 ├── requirements.txt              # Dependencies
 └── README.md                     # Documentation
+## 📸 Dashboard Preview
 
+### 1. Single Order Checkout Inference
+
+<img width="1600" height="809" alt="WhatsApp Image 2026-12-15 at 1 28 14 AM" src="https://github.com/user-attachments/assets/c71a3f57-094d-4b6d-96b0-517ed512d904" />
+
+
+### 2. Automated Warehouse Batch Scan (100 Orders)
+<img width="1600" height="819" alt="WhatsApp Image 2026-12-15 at 1 29 12 AM" src="https://github.com/user-attachments/assets/5f97f357-d0f2-43db-977c-e2db7ff16eee" />
+
+
+
+---
 
 ⚙️ How to Run the Project Locally
 
