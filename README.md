@@ -69,8 +69,8 @@ RTO-Predictor-Pro/
 
 Step 1: Clone & Setup Environment
 
-git clone https://github.com/yourusername/RTO-Predictor-Pro.git
-cd RTO-Predictor-Pro
+git clone https://github.com/ShauryaNarang2005/ecommerce-cod-rto-predictor.git
+cd ecommerce-cod-rto-predictor
 
 # Create and activate virtual environment
 python -m venv renv
